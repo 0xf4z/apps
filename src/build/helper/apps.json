@@ -223,13 +223,13 @@
 			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Adobe+Photoshop"
 		},
 		"com.adobe.premiere": {
-			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Adobe+Premiere+Rush"
+			"list_url": "https://www.apkmirror.com/apk/adobe/rush-for-samsung/adobe-premiere-rush-for-samsung-video-editor/"
 		},
 		"com.comuto": {
 			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=BlaBlaCar"
 		},
 		"com.canva.editor": {
-			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Canva"
+			"list_url": "https://www.apkmirror.com/uploads/?appcategory=canva-design-photo-video"
 		},
 		"org.cryptomator.freemium": {
 			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Cryptomator"
@@ -271,6 +271,18 @@
 		},
 		"com.generalcomp.truecloud": {
 			"download_url": "https://apkpure.net/true-cloud/com.generalcomp.truecloud/download/"
+		},
+		"org.quantumbadger.redreader": {
+			"download_url": "https://apkpure.net/redreader/org.quantumbadger.redreader/download/"
+		},
+		"com.alightcreative.motion": {
+			"download_url": "https://apkpure.net/alight-motion-app/com.alightcreative.motion/download/"
+		},
+		"com.imo.android.imoim": {
+			"download_url": "https://apkpure.net/imo-international-calls-chat/com.imo.android.imoim/download/"
+		},
+		"org.cryptomator.freemium": {
+			"download_url": "https://apkpure.net/cryptomator-protect-privacy/org.cryptomator.freemium/download/"
 		}
 	}
 }
