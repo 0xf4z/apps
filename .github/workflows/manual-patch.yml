@@ -3,6 +3,7 @@ permissions: write-all
 env:
   repository: ${{ github.repository }}
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 on:
   workflow_dispatch:
     inputs:
@@ -14,30 +15,27 @@ on:
         options:
           - 'Morphe'
           - 'Reseam'
-          - 'RVX-lavinhoque33'
-          - 'RVE-anddea-stable'
           - 'Twitter Piko Stable'
           - 'DeRevanced'
           - 'Loki'
           - 'HushFacebook'
+          - 'HushGram'
           - 'HushMessenger'
+          - 'HushPinterest'
+          - 'HushTelegram'
           - 'HushThreads'
-          - 'Piko IG Lite'
           - 'Prathxm Chess.com'
           - 'bufferk Medium'
           - 'hoo-dles'
           - 'bufferk'
           - 'heval99'
           - 'arandomhooman'
-          - 'docbt'
-          - 'browzomje'
-          - 'MightyMich'
-          - 'Venus'
           - 'Bettercord'
+          - 'docbt'
+          - 'MightyMich'
           - 'bearinmindcat Gmail'
           - 'rushiranpise'
           - 'rushiforai Flightradar24'
-          - 'jagjordi'
           - 'hyzor Trakt'
           - 'gearhead'
           - 'forsigh'

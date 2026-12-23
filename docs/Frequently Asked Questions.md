@@ -23,17 +23,19 @@ Click "I understand my workflows, go ahead and enable them"
 Follow these steps to run the workflow for Manual Patch apps!
 ![](../docs/image/FAQ/patching-app-3.png)
 
-For YouTube and YouTube Music using lavinhoque33's ReVanced Extended patches, select `RVX-lavinhoque33` in the `1. Manual Patch` workflow.
+For YouTube and YouTube Music, select `Morphe`. Both apps are built only for arm64-v8a and armeabi-v7a, with no universal, x86_64 or x86 APKs.
+
+For Discord, select `Bettercord`; it is the only Discord build provider.
 
 For Gmail using bearinmindcat patches, select `bearinmindcat Gmail`. The build uses the source's default patch selections; the optional Add microG-RE support patch remains disabled by default and can be enabled in the selection's `include-patches` file.
 
-For the additional Stable providers, select `HushMessenger`, `HushThreads`, `Piko IG Lite`, `Prathxm Chess.com` or `bufferk Medium`. All five are scheduled. Medium uses APKPure with an APKMirror fallback for the detected compatible version; the other four use the existing APKMirror compatible-version downloader. Existing HushFacebook build choices are unchanged.
+For Hush-based builds, select `HushFacebook`, `HushGram`, `HushMessenger`, `HushPinterest`, `HushTelegram` or `HushThreads`. `HushGram` is the Hush Instagram source. `Prathxm Chess.com` and `bufferk Medium` remain available; Medium uses APKPure with an APKMirror fallback for the detected compatible version.
 
 For Trakt using hyzor patches, select `hyzor Trakt`.
 
 For Android Auto using Gearhead Patches, select `gearhead`. The patch author marks non-rooted use as untested; a re-signed Android Auto may not connect to a car.
 
-For Waze using Forsigh patches, select `forsigh`. This is an additional stable build alongside the existing rushiranpise Waze builds.
+For Waze using Forsigh patches, select `forsigh`; it is the only Waze build provider.
 
 For CamScanner using hoo-dles patches, select `hoo-dles`. The build uses the `camscanner-hoo-dles` patch selection and stable Hoo-dles patches.
 
@@ -41,7 +43,7 @@ For Truecaller and Shazam using Heval Morphe Patches, select `heval99` in the `1
 
 For WhatsApp using MightyMich patches, select `MightyMich` in the `1. Manual Patch` workflow.
 
-For Adobe Acrobat, select `rushiranpise`. Flightradar24 is available through `rushiforai Flightradar24` or the stable `jagjordi` choice.
+For Adobe Acrobat, select `rushiranpise`. Flightradar24 uses `rushiforai Flightradar24`, whose patch source includes the requested Doom patches.
 
 Single-app providers may share a scheduled runner in small batches. Only providers with a missing or outdated APK are selected, and their build files remain isolated. Manual choices still build just the selected provider.
 
@@ -57,6 +59,9 @@ You should open the folder `Revanced-And-Revanced-Extended-Non-Root/src/patches/
 
 * For Google Photos using Loki Patches: https://github.com/lokesh-sparrow/loki-patches
 * For Flightradar24 using rushiforai: https://github.com/rushiforai/morphe-patches
+* For Instagram using HushGram: https://github.com/SysAdminDoc/HushGram
+* For Pinterest using HushPinterest: https://github.com/SysAdminDoc/HushPinterest
+* For Telegram using HushTelegram: https://github.com/SysAdminDoc/HushTelegram
 * For Gmail using bearinmindcat: https://github.com/bearinmindcat/morphe-patches
 * For Trakt using hyzor: https://github.com/hyzor/hyzor-morphe-patches
 * For Android Auto using Gearhead Patches: https://github.com/ccloud-admin/gearhead-patches
@@ -64,12 +69,13 @@ You should open the folder `Revanced-And-Revanced-Extended-Non-Root/src/patches/
 * For CamScanner using hoo-dles patches: https://github.com/hoo-dles/morphe-patches
 * For Revanced: https://github.com/revanced/revanced-patches
 * For Revanced Extended: https://github.com/inotia00/revanced-patches/tree/revanced-extended
-* For Revanced Extended forked by lavinhoque33: https://github.com/lavinhoque33/revanced-patches
 * For Revanced Extended Android 6 & 7: https://github.com/kitadai31/revanced-patches-android6-7/tree/revanced-extended
 
 For Google Photos using Loki Patches, use [gg-photos-loki](../src/patches/gg-photos-loki). The stable build uses Loki's default Google Photos patches and requires MicroG RE signed in to the same Google account. See the [Loki Google Photos guide](https://github.com/lokesh-sparrow/loki-patches/blob/main/docs/apps/google-photos.md).
 
 For Trakt, Android Auto and Waze, use [trakt-hyzor](../src/patches/trakt-hyzor), [android-auto-gearhead](../src/patches/android-auto-gearhead) and [waze-forsigh](../src/patches/waze-forsigh), respectively.
+
+For Instagram, Pinterest and Telegram, use [instagram-hushgram](../src/patches/instagram-hushgram), [pinterest-hushpinterest](../src/patches/pinterest-hushpinterest) and [telegram-hushtelegram](../src/patches/telegram-hushtelegram), respectively.
 
 For CamScanner using hoo-dles patches, use [camscanner-hoo-dles](../src/patches/camscanner-hoo-dles).
 
@@ -81,11 +87,10 @@ For Adobe Acrobat, use [adobe-acrobat-rushiranpise](../src/patches/adobe-acrobat
 
 For Shazam, use [shazam-heval99](../src/patches/shazam-heval99). See [patches](https://github.com/heval99/Heval-Morphe-Patches) for available patches.
 
-For Flightradar24, use [flightradar24-rushiforai](../src/patches/flightradar24-rushiforai) or [flightradar24-jagjordi](../src/patches/flightradar24-jagjordi). See [rushiforai patches](https://github.com/rushiforai/morphe-patches) and [jagjordi patches](https://github.com/jagjordi/morphe-patches) for available patches. The universal `Bypass private DNS` patch is excluded by default in the jagjordi selection.
+For Flightradar24, use [flightradar24-rushiforai](../src/patches/flightradar24-rushiforai) and see [rushiforai patches](https://github.com/rushiforai/morphe-patches) for available patches.
 
 For Gmail, use [gmail-bearinmindcat](../src/patches/gmail-bearinmindcat) and see [bearinmindcat patches](https://github.com/bearinmindcat/morphe-patches).
 
-For lavinhoque33 builds, use [youtube-lavinhoque33](../src/patches/youtube-lavinhoque33) and [youtube-music-lavinhoque33](../src/patches/youtube-music-lavinhoque33). Keep `GmsCore support` enabled for non-root installations.
 
 ---
 
@@ -103,9 +108,7 @@ For WhatsApp, use [mightymich.json](../src/options/mightymich.json).
 
 For Adobe Acrobat, use [rushiranpise.json](../src/options/rushiranpise.json).
 
-For Flightradar24, use [rushiforai.json](../src/options/rushiforai.json) or [jagjordi.json](../src/options/jagjordi.json). For Gmail, use [bearinmindcat.json](../src/options/bearinmindcat.json).
-
-For lavinhoque33 builds, use [lavinhoque33.json](../src/options/lavinhoque33.json).
+For Flightradar24, use [rushiforai.json](../src/options/rushiforai.json). For Gmail, use [bearinmindcat.json](../src/options/bearinmindcat.json).
 
 Revanced alias no longer use options.json anymore use directly `Revanced-And-Revanced-Extended-Non-Root/src/patches/` instead.
 
@@ -131,10 +134,6 @@ For issues with Heval Morphe Patches, use the [heval99 patch issue tracker](http
 For issues with MightyMich patches, use the [MightyMich patch issue tracker](https://github.com/mich111discord/MightyMichs-Patches/issues).
 
 For issues with rushiranpise patches, use the [patch issue tracker](https://github.com/rushiranpise/morphe-patches/issues).
-
-For issues with jagjordi patches, use the [patch issue tracker](https://github.com/jagjordi/morphe-patches/issues).
-
-For issues with lavinhoque33 patches, use the [lavinhoque33 patch issue tracker](https://github.com/lavinhoque33/revanced-patches/issues).
 
 ---
 

@@ -13,14 +13,6 @@ bufferk_dl(){
 	get_apk "com.brave.browser" "brave-browser-arm64-v8a" "bundle" "arm64-v8a" || exit 1
 	patch "brave-browser-arm64-v8a" "bufferk"
 }
-2() {
-	bufferk_dl
-	# Patch Truecaller:
-	# Arm64-v8a
-	get_patches_key "truecaller-bufferk"
-	get_apk "com.truecaller" "truecaller-arm64-v8a" "bundle" || exit 1
-	patch "truecaller-arm64-v8a" "bufferk"
-}
 3() {
 	bufferk_dl
 	get_patches_key "medium-bufferk"
@@ -31,9 +23,6 @@ bufferk_dl(){
 case "$1" in
     1)
         1
-        ;;
-    2)
-        2
         ;;
     3)
         3

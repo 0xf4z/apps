@@ -13,31 +13,6 @@ derevanced_dl(){
 	get_apk "com.google.android.apps.photos" "gg-photos-arm64-v8a" "apk" || exit 1
 	patch "gg-photos-arm64-v8a" "derevanced"
 }
-2() {
-	derevanced_dl
-	# Patch Messenger:
-	# Arm64-v8a
-	get_patches_key "messenger-derevanced"
-	get_apk "com.facebook.orca" "messenger-arm64-v8a" "apk" "arm64-v8a" "nodpi" "Android 9.0+" || exit 1
-	patch "messenger-arm64-v8a" "derevanced"
-	# Patch Facebook:
-	# Arm64-v8a
-	get_patches_key "facebook-derevanced"
-	get_apk "com.facebook.katana" "facebook-arm64-v8a" "bundle" "arm64-v8a" "nodpi" "Android 11+" || exit 1
-	patch "facebook-arm64-v8a" "derevanced"
-}
-3() {
-	derevanced_dl
-	# Patch Twitch:
-	get_patches_key "twitch-derevanced"
-	get_apk "tv.twitch.android.app" "twitch" "bundle_extract"
-	split_editor "twitch" "twitch"
-	patch "twitch" "derevanced"
-	# Patch Twitch Arm64-v8a:
-	get_patches_key "twitch-derevanced"
-	split_editor "twitch" "twitch-arm64-v8a" "exclude" "split_config.armeabi_v7a split_config.x86 split_config.x86_64"
-	patch "twitch-arm64-v8a" "derevanced"
-}
 4() {
 	derevanced_dl
 	# Patch SoundCloud:
@@ -68,10 +43,6 @@ derevanced_dl(){
 	get_patches_key "protonmail-derevanced"
 	get_apk "ch.protonmail.android" "protonmail" "apk" || exit 1
 	patch "protonmail" "derevanced"
-	# Patch Threads
-	get_patches_key "Threads-derevanced"
-	get_apk "com.instagram.barcelona" "threads-arm64-v8a" "bundle" "arm64-v8a" "160-480dpi" "Android 9.0+" || exit 1
-	patch "threads-arm64-v8a" "derevanced"
 }
 9() {
 	derevanced_dl
@@ -83,12 +54,6 @@ derevanced_dl(){
 case "$1" in
     1)
         1
-        ;;
-    2)
-        2
-        ;;
-    3)
-        3
         ;;
     4)
         4

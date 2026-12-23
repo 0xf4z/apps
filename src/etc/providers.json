@@ -4,19 +4,21 @@
     "script": "morphe.sh",
     "targets": {"1": "YouTube", "2": "Reddit", "3": "YouTube Music"},
     "check": {"repo": "MorpheApp/morphe-patches", "mode": "latest",
-      "assets": ["youtube-morphe.apk"]}
+      "assets": ["youtube-arm64-v8a-morphe.apk", "youtube-armeabi-v7a-morphe.apk",
+        "reddit-morphe.apk", "reddit-arm64-v8a-morphe.apk",
+        "youtube-music-arm64-v8a-morphe.apk", "youtube-music-armeabi-v7a-morphe.apk"]}
   },
   {
     "choice": "Reseam", "label": "Reseam Stable",
     "script": "reseam.sh",
-    "targets": {"1": "YouTube + YouTube Music", "2": "Reddit + Twitter", "3": "Instagram", "4": "Twitch + Discord", "5": "Pinterest + Threads", "6": "Telegram", "7": "Messenger", "8": "Facebook"},
+    "targets": {"2": "Twitter"},
     "check": {"repo": "Reseam/patches", "mode": "patch-stable",
-      "assets": ["youtube-reseam.apk", "messenger-arm64-v8a-reseam.apk", "facebook-arm64-v8a-reseam.apk"]}
+      "assets": ["twitter-reseam.apk"]}
   },
   {
     "choice": "DeRevanced", "label": "DeRevanced Stable",
     "script": "DeRevanced.sh",
-    "targets": {"1": "Google Photos", "2": "Messenger + Facebook", "3": "Twitch", "4": "SoundCloud", "5": "RAR", "7": "Proton Mail + Threads", "9": "Google Recorder"},
+    "targets": {"1": "Google Photos", "4": "SoundCloud", "5": "RAR", "7": "Proton Mail", "9": "Google Recorder"},
     "check": {"repo": "RookieEnough/De-ReVanced", "mode": "patch-stable",
       "assets": ["gg-photos-arm64-v8a-derevanced.apk"]}
   },
@@ -29,24 +31,10 @@
       "assets": ["gg-photos-arm64-v8a-loki.apk"]}
   },
   {
-    "choice": "RVX-lavinhoque33", "label": "RVX (lavinhoque33) Stable",
-    "script": "lavinhoque33.sh",
-    "targets": {"1": "YouTube", "2": "YouTube Music"},
-    "check": {"repo": "lavinhoque33/revanced-patches", "mode": "patch-stable",
-      "assets": ["youtube-lavinhoque33.apk", "youtube-music-arm64-v8a-lavinhoque33.apk"]}
-  },
-  {
-    "choice": "RVE-anddea-stable", "label": "RVE (Anddea) Stable",
-    "script": "Anddea-Revanced-Extended.sh",
-    "targets": {"1": "YouTube", "2": "YouTube Music"},
-    "check": {"repo": "anddea/revanced-patches", "mode": "latest",
-      "assets": ["youtube-stable-anddea.apk"]}
-  },
-  {
     "choice": "Twitter Piko Stable", "label": "Piko Stable",
     "script": "Piko.sh",
     "setup": "piko",
-    "targets": {"1": "Twitter", "2": "Instagram"},
+    "targets": {"1": "Twitter"},
     "check": {"repo": "crimera/piko", "mode": "latest",
       "assets": ["twitter-stable-piko.apk"]}
   },
@@ -59,6 +47,14 @@
       "assets": ["facebook-arm64-v8a-hushfacebook.apk"]}
   },
   {
+    "choice": "HushGram", "label": "HushGram Stable",
+    "script": "hushgram.sh",
+    "batch": "stable",
+    "targets": {"": "Instagram"},
+    "check": {"repo": "SysAdminDoc/HushGram", "mode": "patch-stable",
+      "assets": ["instagram-arm64-v8a-hushgram.apk"]}
+  },
+  {
     "choice": "HushMessenger", "label": "HushMessenger Stable",
     "script": "hushmessenger.sh",
     "batch": "stable",
@@ -67,20 +63,28 @@
       "assets": ["messenger-arm64-v8a-hushmessenger.apk"]}
   },
   {
+    "choice": "HushPinterest", "label": "HushPinterest Stable",
+    "script": "hushpinterest.sh",
+    "batch": "stable",
+    "targets": {"": "Pinterest"},
+    "check": {"repo": "SysAdminDoc/HushPinterest", "mode": "patch-stable",
+      "assets": ["pinterest-hushpinterest.apk"]}
+  },
+  {
+    "choice": "HushTelegram", "label": "HushTelegram Stable",
+    "script": "hushtelegram.sh",
+    "batch": "stable",
+    "targets": {"": "Telegram"},
+    "check": {"repo": "SysAdminDoc/HushTelegram", "mode": "patch-stable",
+      "assets": ["telegram-hushtelegram.apk"]}
+  },
+  {
     "choice": "HushThreads", "label": "HushThreads Stable",
     "script": "hushthreads.sh",
     "batch": "stable",
     "targets": {"": "Threads"},
     "check": {"repo": "SysAdminDoc/HushThreads", "mode": "patch-stable",
       "assets": ["threads-arm64-v8a-hushthreads.apk"]}
-  },
-  {
-    "choice": "Piko IG Lite", "label": "Piko IG Lite Stable",
-    "script": "piko-ig-lite.sh",
-    "batch": "stable",
-    "targets": {"": "Instagram"},
-    "check": {"repo": "crimera/piko-ig-lite", "mode": "patch-stable",
-      "assets": ["instagram-arm64-v8a-piko-ig-lite.apk"]}
   },
   {
     "choice": "Prathxm Chess.com", "label": "Prathxm Chess.com Stable",
@@ -106,7 +110,7 @@
   {
     "choice": "bufferk", "label": "bufferk Stable",
     "script": "bufferk.sh",
-    "targets": {"1": "Brave Browser", "2": "Truecaller"},
+    "targets": {"1": "Brave Browser"},
     "check": {"repo": "bufferk/morphe-patches", "mode": "patch-stable",
       "assets": ["brave-browser-arm64-v8a-bufferk.apk"]}
   },
@@ -125,12 +129,12 @@
       "assets": ["twitch-arandomhooman.apk"]}
   },
   {
-    "choice": "browzomje", "label": "browzomje Stable",
-    "script": "browzomje.sh",
+    "choice": "Bettercord", "label": "Bettercord Stable",
+    "script": "bettercord.sh",
     "batch": "stable",
-    "targets": {"": "Pinterest"},
-    "check": {"repo": "browzomje/browzomje-patches", "mode": "patch-stable",
-      "assets": ["pinterest-browzomje.apk"]}
+    "targets": {"": "Discord"},
+    "check": {"repo": "Kevz-ozz/Bettercord-Patches", "mode": "patch-stable",
+      "assets": ["discord-bettercord.apk"]}
   },
   {
     "choice": "MightyMich", "label": "MightyMich Stable",
@@ -139,22 +143,6 @@
     "targets": {"": "WhatsApp"},
     "check": {"repo": "mich111discord/MightyMichs-Patches", "mode": "patch-stable",
       "assets": ["whatsapp-arm64-v8a-mightymich.apk"]}
-  },
-  {
-    "choice": "Venus", "label": "Venus Stable",
-    "script": "venus.sh",
-    "batch": "stable",
-    "targets": {"": "Discord"},
-    "check": {"repo": "VenusIsJaded/Venus-Patches", "mode": "patch-stable",
-      "assets": ["discord-venus.apk"]}
-  },
-  {
-    "choice": "Bettercord", "label": "Bettercord Stable",
-    "script": "bettercord.sh",
-    "batch": "stable",
-    "targets": {"": "Discord"},
-    "check": {"repo": "Kevz-ozz/Bettercord-Patches", "mode": "patch-stable",
-      "assets": ["discord-bettercord.apk"]}
   },
   {
     "choice": "docbt", "label": "docbt Stable",
@@ -176,7 +164,7 @@
     "choice": "rushiranpise", "label": "rushiranpise Stable",
     "script": "rushiranpise.sh",
     "setup": "rushiranpise",
-    "targets": {"1": "Waze + AdGuard", "2": "Proton VPN", "3": "Windscribe", "5": "Adobe Acrobat"},
+    "targets": {"1": "AdGuard", "2": "Proton VPN", "3": "Windscribe", "5": "Adobe Acrobat"},
     "check": {"repo": "rushiranpise/morphe-patches", "mode": "patch-stable",
       "assets": ["adguard-rushiranpise.apk", "adobe-acrobat-rushiranpise.apk"]}
   },
@@ -187,14 +175,6 @@
     "targets": {"": "Flightradar24"},
     "check": {"repo": "rushiforai/morphe-patches", "mode": "patch-stable",
       "assets": ["flightradar24-arm64-v8a-rushiforai.apk"]}
-  },
-  {
-    "choice": "jagjordi", "label": "jagjordi Stable",
-    "script": "jagjordi.sh",
-    "batch": "stable",
-    "targets": {"": "Flightradar24"},
-    "check": {"repo": "jagjordi/morphe-patches", "mode": "patch-stable",
-      "assets": ["flightradar24-arm64-v8a-jagjordi.apk"]}
   },
   {
     "choice": "hyzor Trakt", "label": "hyzor Trakt Stable",

@@ -8,31 +8,11 @@ morphe_dl(){
 }
 1() {
 	morphe_dl
-	# Patch YouTube:
-	get_patches_key "youtube-morphe"
-	get_apk "com.google.android.youtube" "youtube" "apk" || exit 1
-	patch "youtube" "morphe"
-	# Remove unused architectures
-	for i in {0..3}; do
-		split_arch "youtube" "morphe"
+	for arch in arm64-v8a armeabi-v7a; do
+		get_patches_key "youtube-morphe"
+		get_apk "com.google.android.youtube" "youtube-$arch" "apk" "$arch" || exit 1
+		patch "youtube-$arch" "morphe"
 	done
-	# Patch Youtube Arm64-v8a
-	#get_patches_key "youtube-morphe"
-	#get_apk "com.google.android.youtube" "youtube" "bundle_extract"
-	#split_editor "youtube" "youtube-arm64-v8a" "exclude" "split_config.armeabi_v7a split_config.x86 split_config.x86_64"
-	#patch "youtube-arm64-v8a" "morphe"
-	# Patch Youtube Armeabi-v7a
-	#get_patches_key "youtube-morphe"
-	#split_editor "youtube" "youtube-armeabi-v7a" "exclude" "split_config.arm64_v8a split_config.x86 split_config.x86_64"
-	#patch "youtube-armeabi-v7a" "morphe"
-	# Patch Youtube x86
-	#get_patches_key "youtube-morphe" 
-	#split_editor "youtube" "youtube-x86" "exclude" "split_config.arm64_v8a split_config.armeabi_v7a split_config.x86_64"
-	#patch "youtube-x86" "morphe"
-	# Patch Youtube x86_64
-	#get_patches_key "youtube-morphe"
-	#split_editor "youtube" "youtube-x86_64" "exclude" "split_config.arm64_v8a split_config.armeabi_v7a split_config.x86"
-	#patch "youtube-x86_64" "morphe"
 }
 2() {
 	morphe_dl
@@ -48,11 +28,11 @@ morphe_dl(){
 }
 3() {
 	morphe_dl
-	# Patch YouTube Music:
-	# Arm64-v8a
-	get_patches_key "youtube-music-morphe"
-	get_apk "com.google.android.apps.youtube.music" "youtube-music-arm64-v8a" "apk" "arm64-v8a" || exit 1
-	patch "youtube-music-arm64-v8a" "morphe"
+	for arch in arm64-v8a armeabi-v7a; do
+		get_patches_key "youtube-music-morphe"
+		get_apk "com.google.android.apps.youtube.music" "youtube-music-$arch" "apk" "$arch" || exit 1
+		patch "youtube-music-$arch" "morphe"
+	done
 }
 case "$1" in
     1)

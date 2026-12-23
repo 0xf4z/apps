@@ -14,7 +14,7 @@ user_agent=$(wget -qO- --timeout=15 --tries=1 https://www.whatismybrowser.com/gu
 || user_agent=
 [ -z "$user_agent" ] && {
   user_agent='Mozilla/5.0 (Android 16; Mobile; rv:146.0) Gecko/146.0 Firefox/146.0'
-  echo "[-] Can't found lastest user-agent"
+  echo "[-] Could not fetch the latest user-agent; using the built-in fallback"
 }
 
 #################################################
@@ -154,7 +154,7 @@ dl_gh() {
   fi
 
   if [[ "$tag" == "prerelease" ]]; then
-    release_json=$(wget -qO- "https://api.github.com/repos/$owner/$repo/releases") || {
+    release_json=$(gh api "repos/$owner/$repo/releases?per_page=100") || {
       red_log "[-] Cannot retrieve releases for $owner/$repo"
       exit 1
     }
@@ -164,7 +164,7 @@ dl_gh() {
     }
   else
     [[ "$tag" == "latest" ]] && endpoint="latest" || endpoint="tags/$tag"
-    release_json=$(wget -qO- "https://api.github.com/repos/$owner/$repo/releases/$endpoint") || {
+    release_json=$(gh api "repos/$owner/$repo/releases/$endpoint") || {
       red_log "[-] Cannot retrieve $owner/$repo release $tag"
       exit 1
     }

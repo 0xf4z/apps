@@ -4,17 +4,11 @@ source src/build/utils.sh
 variant=stable
 dl_gh "morphe-desktop" "MorpheApp" "latest"
 dl_gh "piko" "crimera" "latest"
-instagram="instagram-arm64-v8a"
 case "$1" in
     1)
         get_patches_key "twitter-piko"
         get_apk "com.twitter.android" "twitter-$variant" "bundle" || exit 1
         patch "twitter-$variant" "piko"
-        ;;
-    2)
-        get_patches_key "instagram-piko"
-        get_apk "com.instagram.android" "$instagram" "bundle" "arm64-v8a" "120-640dpi" "Android 9.0+" || exit 1
-        patch "$instagram" "piko"
         ;;
     *) red_log "[-] Unknown Piko target: $1"; exit 1 ;;
 esac
