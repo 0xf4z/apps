@@ -1,9 +1,12 @@
 [
   {
-    "Custom branding": {
-      "enabled": true,
-      "options": {
-        "appIcon": "Original"
+    "meta": {},
+    "patches": {
+      "Custom branding": {
+        "enabled": true,
+        "options": {
+          "appIcon": "Original"
+        }
       }
     }
   }
