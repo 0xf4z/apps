@@ -11,7 +11,7 @@ fi
 while IFS= read -r candidate; do
     [[ -n "$candidate" ]] || continue
     version=$candidate
-    rm -f "./download/$app.apk" "./download/$app.apkm" "./release/$app$patch_suffix-mightymich.apk" || exit 1
+    rm -f "./download/$app.apk" "./download/$app.apkm" "./release/$app-mightymich.apk" || exit 1
     green_log "[+] Trying advertised WhatsApp version $candidate"
     if get_apk "$pkg" "$app" "bundle" &&
         verify_stock_apk "./download/$app.apk" "$pkg" "$candidate"; then
@@ -24,7 +24,7 @@ while IFS= read -r candidate; do
     else
         yellow_log "[!] WhatsApp $candidate unavailable or invalid; trying next advertised version"
     fi
-    rm -f "./release/$app$patch_suffix-mightymich.apk" || exit 1
+    rm -f "./release/$app-mightymich.apk" || exit 1
 done < <(printf '%s\n' "$versions" | sort -rVu)
 red_log "[-] No advertised WhatsApp version downloaded and patched successfully"
 exit 1

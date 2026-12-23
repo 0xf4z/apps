@@ -25,7 +25,48 @@ jobs:
         id: patch-xposed
         if: steps.check-gh-xposed.outputs.internet_error == '0'
         run: bash src/build/Xposed.sh ${{ matrix.run }}
-      - name: Releasing APK files
-        id: release-xposed
-        if: steps.check-gh-xposed.outputs.internet_error == '0'
+      - name: Stage APKs for the release job
+        if: always()
+        run: |
+          mkdir -p artifact
+          shopt -s nullglob
+          apks=(release/*.apk)
+          if ((${#apks[@]})); then
+            cp "${apks[@]}" artifact/
+          fi
+          touch "artifact/status-${{ strategy.job-index }}.txt"
+      - name: Upload build artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: xposed-${{ strategy.job-index }}
+          path: artifact/
+          retention-days: 1
+
+  Release-Xposed:
+    name: Publish Xposed APKs
+    needs: Patch-Xposed
+    if: ${{ always() && !cancelled() }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+      - name: Download build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: xposed-*
+          merge-multiple: true
+          path: release
+      - name: Check for APKs
+        id: apks
+        run: |
+          shopt -s nullglob
+          files=(release/*.apk)
+          if ((${#files[@]})); then
+            echo 'has_apks=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'has_apks=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish successfully built APKs
+        if: steps.apks.outputs.has_apks == 'true'
         uses: ./.github/actions/release

@@ -13,55 +13,34 @@ on:
         type: choice
         options:
           - 'Morphe'
-          - 'Morphe Beta'
           - 'Reseam'
-          - 'Reseam Beta'
           - 'RVX-lavinhoque33'
-          - 'RVX-lavinhoque33 Beta'
           - 'RVE-anddea-stable'
-          - 'RVE-anddea-beta'
           - 'Twitter Piko Stable'
-          - 'Twitter Piko Beta'
           - 'DeRevanced'
-          - 'DeRevanced Beta'
           - 'Loki'
           - 'HushFacebook'
-          - 'HushFacebook Beta'
           - 'HushMessenger'
           - 'HushThreads'
           - 'Piko IG Lite'
           - 'Prathxm Chess.com'
           - 'bufferk Medium'
           - 'hoo-dles'
-          - 'hoo-dles Beta'
           - 'bufferk'
-          - 'bufferk Beta'
           - 'heval99'
-          - 'heval99 Beta'
           - 'arandomhooman'
-          - 'arandomhooman Beta'
           - 'docbt'
-          - 'docbt Beta'
           - 'browzomje'
-          - 'browzomje Beta'
           - 'MightyMich'
-          - 'MightyMich Beta'
           - 'Venus'
-          - 'Venus Beta'
           - 'Bettercord'
-          - 'Bettercord Beta'
           - 'bearinmindcat Gmail'
           - 'rushiranpise'
-          - 'rushiranpise Beta'
           - 'rushiforai Flightradar24'
           - 'jagjordi'
-          - 'jagjordi Beta'
           - 'hyzor Trakt'
-          - 'hyzor Trakt Beta'
           - 'gearhead'
-          - 'gearhead Beta'
           - 'forsigh'
-          - 'heval99 CamScanner Beta'
   workflow_call:
     inputs:
       org:
@@ -127,6 +106,48 @@ jobs:
           youtube_music_experimental_support: ${{ steps.experimental-check.outputs.youtube_music_experimental_support }}
           reddit_experimental_support: ${{ steps.experimental-check.outputs.reddit_experimental_support }}
         run: bash src/build/patch-batch.sh
+      - name: Stage APKs for the release job
+        if: always()
+        run: |
+          mkdir -p artifact
+          shopt -s nullglob
+          apks=(release/*.apk)
+          if ((${#apks[@]})); then
+            cp "${apks[@]}" artifact/
+          fi
+          touch "artifact/status-${{ strategy.job-index }}.txt"
+      - name: Upload build artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: patch-${{ strategy.job-index }}
+          path: artifact/
+          retention-days: 1
+
+  release:
+    name: Publish built APKs
+    needs: [plan, patch]
+    if: ${{ always() && !cancelled() && needs.plan.outputs.has_jobs == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.2
+      - name: Download build artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: patch-*
+          merge-multiple: true
+          path: release
+      - name: Check for APKs
+        id: apks
+        run: |
+          shopt -s nullglob
+          files=(release/*.apk)
+          if ((${#files[@]})); then
+            echo 'has_apks=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'has_apks=false' >> "$GITHUB_OUTPUT"
+          fi
       - name: Publish successfully built APKs
-        if: ${{ !cancelled() && steps.patch.outputs.has_apks == 'true' }}
+        if: steps.apks.outputs.has_apks == 'true'
         uses: ./.github/actions/release

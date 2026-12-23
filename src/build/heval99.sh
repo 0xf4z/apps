@@ -1,5 +1,5 @@
 #!/bin/bash
-# heval99 builds for Truecaller, Shazam and CamScanner
+# heval99 builds for Truecaller and Shazam
 source ./src/build/utils.sh
 #################################################
 # Download requirements
@@ -19,13 +19,6 @@ case "${1:-truecaller}" in
         detect_version "com.shazam.android"
         get_apk "com.shazam.android" "shazam-arm64-v8a" "bundle" "arm64-v8a"
         patch "shazam-arm64-v8a" "heval99"
-        ;;
-    camscanner)
-        # CamScanner is currently available in the Heval pre-release channel.
-        get_patches_key "camscanner-heval99"
-        # Use APKPure directly for the build suffix missing from APKMirror.
-        get_apk "com.intsig.camscanner" "camscanner" "bundle" "arm64-v8a" "" "" "apkpure" || exit 1
-        patch "camscanner" "heval99"
         ;;
     *)
         red_log "[-] Unknown build: $1"

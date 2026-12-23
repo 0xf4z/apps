@@ -15,7 +15,7 @@ jq -er '
                target: {script: $provider.script, arg: .key}}]
         | ([.[] | select(.batch == "")
             | {name: (.app + " - " + .label), setup, targets: [.target]}]
-           + batches("stable") + batches("beta"));
+           + batches("stable"));
 
     . as $providers
     | ($providers | map(.choice)) as $known
@@ -26,7 +26,7 @@ jq -er '
       elif ($selected | type) != "array" or any($selected[]; . as $choice | ($known | index($choice)) == null) then
         error("Unknown patch provider selection")
       elif any($providers[]; (.targets | length) == 0 or
-            ((.batch // "") as $batch | ["", "stable", "beta"] | index($batch)) == null or
+            ((.batch // "") as $batch | ["", "stable"] | index($batch)) == null or
             ((.batch // "") != "" and (.setup // "") != "")) then
         error("Invalid provider targets, batch or setup")
       elif ($providers | jobs | length) > 254 then

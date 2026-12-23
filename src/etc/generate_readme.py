@@ -365,11 +365,11 @@ def generate_readme(readme, repository):
     ]
     index.extend((
         '**Quick start:** Choose an app, expand its name, then select a provider (if needed). '
-        'Choose a channel if offered, then tap an APK link; use Universal if unsure and available.',
+        'Then tap an APK link; use Universal if unsure and available.',
         'For automatic updates, use the Add to Obtainium badge for your chosen build family '
         'to import it into [Obtainium](https://github.com/ImranR98/Obtainium). '
         'It attempts to select a compatible APK by CPU architecture; if needed, select one manually. '
-        'Stable, Beta and other editions remain separate.',
+        'Stable and other editions remain separate.',
     ))
     intro = readme[:index_start].replace('<details>\n' + INDEX, '<details open>\n' + INDEX)
     if '<a name="app-index"></a>' not in intro:

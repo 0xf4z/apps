@@ -32,27 +32,25 @@ yellow_log() {
 
 #################################################
 
-# Shared patch release selection for the separate Stable/Beta build entry points.
+# Shared selection of stable patch releases.
 source ./src/etc/patch-release.sh
-patch_suffix=""
-[[ "${PATCH_CHANNEL:-stable}" == "beta" ]] && patch_suffix="-beta"
 
 dl_patch_release() {
-  local channel=${PATCH_CHANNEL:-stable} release assets name url attempt
-  if ! release=$(patch_release "$1" "$channel"); then
-    red_log "[-] Cannot resolve $channel patch release for $1"
+  local release assets name url attempt
+  if ! release=$(patch_release "$1"); then
+    red_log "[-] Cannot resolve stable patch release for $1"
     exit 1
   fi
-  if ! assets=$(patch_assets "$channel" <<< "$release"); then
-    red_log "[-] Cannot read patch assets for $1 ($channel)"
+  if ! assets=$(patch_assets <<< "$release"); then
+    red_log "[-] Cannot read patch assets for $1"
     exit 1
   fi
   if [[ $(jq 'length' <<< "$assets") == 0 ]]; then
-    red_log "[-] No patch bundle in selected $channel release for $1"
+    red_log "[-] No patch bundle in stable release for $1"
     exit 1
   fi
   patch_release_tag=$(jq -er '.tag_name | select(type == "string" and length > 0)' <<< "$release") || exit 1
-  green_log "[+] $1 ($channel): $patch_release_tag"
+  green_log "[+] $1 (stable): $patch_release_tag"
   while IFS=$'\t' read -r name url; do
     if [[ -s "$name" ]]; then
       green_log "[+] Using existing patch bundle $name"
@@ -1182,10 +1180,10 @@ reseam_patch() {
 		trust_args+=" --trust \"$trust\""
 	done
 
-	out="./release/$app$patch_suffix-$options_key.apk"
+	out="./release/$app-$options_key.apk"
 	if [ -n "$abi" ]; then
 		abi_args=" --abi \"$abi\""
-		out="./release/$app-$abi$patch_suffix-$options_key.apk"
+		out="./release/$app-$abi-$options_key.apk"
 	fi
 
 	args=$(reseam_selection_args "$options_key" "$(reseam_catalog "${bundles[@]}")") || return 1
@@ -1252,14 +1250,14 @@ morphe_auto_exclude() {
 
 morphe_patch() {
 	local app="$1" options_key="$2" mode="$3" abi="$4"
-	local mpp_args="" mpp_file out="./release/$app$patch_suffix-$options_key.apk"
+	local mpp_args="" mpp_file out="./release/$app-$options_key.apk"
 	local split_args="" continue_flag=" --continue-on-error" auto_args=""
 	local bundles=()
 	[[ "${MORPHE_STRICT:-0}" == "1" ]] && continue_flag=""
 
 	if [ -n "$abi" ]; then
 		split_args=" --striplibs $abi"
-		out="./release/$app-$abi$patch_suffix-$options_key.apk"
+		out="./release/$app-$abi-$options_key.apk"
 		continue_flag=""
 	fi
 

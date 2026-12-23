@@ -38,14 +38,14 @@ flowchart TD
 4. Update `targets` (argument to display label) in the applicable catalog entries.
    Use the empty string as an argument for a script that takes no argument.
    Update `check.assets` with the exact published filenames when the target is
-   scheduled. Include each supported Beta variant; do not add unsupported ones.
-5. Update download links and relevant FAQ entries. Stable and Beta APK naming
-   conventions are intentionally preserved, including older filename layouts.
+   scheduled. List only variants the provider currently builds.
+5. Update download links and relevant FAQ entries. Preserve established APK
+   filenames, including older layouts.
 
 ## Add or change a patch source
 
 Add or edit its catalog entries and build script(s). A `check` entry contains the
-repository, release mode (`patch-stable`, `patch-beta`, or legacy `latest`) and
+repository, release mode (`patch-stable` or legacy `latest`) and
 APK filenames to compare. Omit `check` for manual-only build providers. Omit
 unsupported providers entirely; adding patch selection files alone does not
 activate automation.
@@ -59,8 +59,8 @@ all catalog `choice` values, and does not need to change when adding an app to
 an existing choice.
 
 The scheduler fetches paginated source releases once per repository and the
-shared `all` release's assets once per run. The planner retains the original
-Stable/Beta batching: compatible single-app targets in groups of up to three;
+shared `all` release's assets once per run. The planner batches compatible
+single-app targets in groups of up to three;
 other targets run separately with their required setup. Targets are isolated
 on disk even within a batch. The planner checks the **entire catalog** against
 254 patch jobs, reserving two jobs for the scheduled checker and planner.
@@ -82,7 +82,7 @@ panels and leaves single-provider apps expanded within their app panel. Keep
 Outdated patches and Lite sections separate as before. Add new architecture links to the corresponding channel
 list item; the generator refreshes its Obtainium badge using the documented
 filenames. For a new download block, use the same list format without a badge;
-the generator adds it. Keep Stable, Beta and other editions separate.
+the generator adds it. Keep release editions separate.
 
 The jump index retains the original app badges in the compact `flat-square`
 style. Popular and other app badges stay visible, and A–Z letter links jump to the

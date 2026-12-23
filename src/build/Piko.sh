@@ -1,19 +1,10 @@
 #!/bin/bash
 # Twitter and Instagram using Piko patches. Keep the historical APK names.
 source src/build/utils.sh
-variant=${BUILD_VARIANT:-stable}
+variant=stable
 dl_gh "morphe-desktop" "MorpheApp" "latest"
-case "$variant" in
-    stable)
-        dl_gh "piko" "crimera" "latest"
-        instagram="instagram-arm64-v8a"
-        ;;
-    beta)
-        PATCH_CHANNEL=beta dl_patch_release "crimera/piko"
-        instagram="instagram-beta-arm64-v8a"
-        ;;
-    *) red_log "[-] Unknown Piko channel: $variant"; exit 1 ;;
-esac
+dl_gh "piko" "crimera" "latest"
+instagram="instagram-arm64-v8a"
 case "$1" in
     1)
         get_patches_key "twitter-piko"

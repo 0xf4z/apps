@@ -28,7 +28,7 @@ while IFS= read -r provider; do
     if [[ ! ${releases_by_repo[$repo]+cached} ]]; then
         if [[ "$repo" == https://codeberg.org/* ]]; then
             # Codeberg stable uses the same resolver as the build, without a GitHub token.
-            if release=$(patch_release "$repo" stable); then
+            if release=$(patch_release "$repo"); then
                 releases_by_repo[$repo]=$(jq -c '[.]' <<< "$release")
             else
                 releases_by_repo[$repo]='[]'
@@ -41,10 +41,9 @@ while IFS= read -r provider; do
     fi
     releases=${releases_by_repo[$repo]}
     case "$mode" in
-        patch-stable|patch-beta)
-            channel=${mode#patch-}
-            if release=$(select_patch_release "$channel" <<< "$releases"); then
-                assets=$(patch_assets "$channel" <<< "$release")
+        patch-stable)
+            if release=$(select_patch_release <<< "$releases"); then
+                assets=$(patch_assets <<< "$release")
                 date1=$(jq -r '[.[] | .updated_at // .created_at // empty] | max // empty' <<< "$assets")
                 published_at=$(jq -r '.published_at' <<< "$release")
                 if [[ $(jq 'length' <<< "$assets") -gt 0 ]]; then

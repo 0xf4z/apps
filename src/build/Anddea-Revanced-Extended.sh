@@ -1,12 +1,8 @@
 #!/bin/bash
 # Revanced Extended forked by Anddea. Keep the historical APK names.
 source src/build/utils.sh
-variant=${BUILD_VARIANT:-stable}
-case "$variant" in
-    stable) dl_gh "revanced-patches" "anddea" "latest" ;;
-    beta) PATCH_CHANNEL=beta dl_patch_release "anddea/revanced-patches" ;;
-    *) red_log "[-] Unknown Anddea channel: $variant"; exit 1 ;;
-esac
+variant=stable
+dl_gh "revanced-patches" "anddea" "latest"
 dl_gh "reseam" "Reseam" "latest"
 
 case "$1" in
@@ -15,8 +11,6 @@ case "$1" in
         get_apk "com.google.android.youtube" "youtube-$variant" "apk" || exit 1
         patch "youtube-$variant" "anddea"
         for i in "${!archs[@]}"; do
-            # Preserve the existing Beta selection reload before architecture builds.
-            if [[ "$variant" == beta ]]; then get_patches_key "youtube-rve-anddea"; fi
             split_arch "youtube-$variant" "anddea"
         done
         ;;

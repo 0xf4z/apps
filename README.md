@@ -40,10 +40,6 @@ Download
 </h1>
 
 > [!IMPORTANT]
-> Beta versions may use dev patches, not beta APK files. For the providers with new separate Beta builds, Beta uses the newest published patch release (stable or pre-release), while Stable uses only published stable patches. New Stable and Beta downloads may not be available until their first successful build. Beta versions have the same package name as Stable versions, so installing them will overwrite the Stable version.
->
-> Scheduled Beta builds check all configured APK variants, including architecture-specific files, so a missing Beta download can be rebuilt even when another variant is already up to date. This does not re-enable discontinued or disabled patch sources.
->
 > Licenses are owned by their respective creators. If you like any modded app, please support the developer who developed it.
 > 
 ---
@@ -105,9 +101,9 @@ Download
 
 **Dependency:** [MicroG RE](#microg-re) · **Help:** [FAQ](docs/Frequently%20Asked%20Questions.md)
 
-**Quick start:** Choose an app, expand its name, then select a provider (if needed). Choose a channel if offered, then tap an APK link; use Universal if unsure and available.
+**Quick start:** Choose an app, expand its name, then select a provider (if needed). Then tap an APK link; use Universal if unsure and available.
 
-For automatic updates, use the Add to Obtainium badge for your chosen build family to import it into [Obtainium](https://github.com/ImranR98/Obtainium). It attempts to select a compatible APK by CPU architecture; if needed, select one manually. Stable, Beta and other editions remain separate.
+For automatic updates, use the Add to Obtainium badge for your chosen build family to import it into [Obtainium](https://github.com/ImranR98/Obtainium). It attempts to select a compatible APK by CPU architecture; if needed, select one manually. Stable and other editions remain separate.
 
 </details>
 
@@ -548,18 +544,12 @@ Original app: [CamScanner:](https://play.google.com/store/apps/details?id=com.in
 <details>
   <summary>Outdated patches</summary>
 
-**[Paresh Patches:](https://gitlab.com/Paresh-Maheshwari/paresh-patches)**
+**[hoo-dles Stable:](https://github.com/hoo-dles/morphe-patches/releases)**
 
 - [Arm64-v8a](../../releases/download/all/camscanner-hoo-dles.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%223e870f8e430a%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22camscanner-hoo-dles%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Acamscanner%5C%5C%5C%5C-hoo%5C%5C%5C%5C-dles%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22camscanner-hoo-dles%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-- **[Beta](https://github.com/hoo-dles/morphe-patches/releases)** — [Arm64-v8a](../../releases/download/all/camscanner-beta-hoo-dles.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22c26e88f48bfe%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22camscanner-beta-hoo-dles%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Acamscanner%5C%5C%5C%5C-beta%5C%5C%5C%5C-hoo%5C%5C%5C%5C-dles%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22camscanner-beta-hoo-dles%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
 
 </details>
 
-**[heval99 (Beta only):](https://github.com/heval99/Heval-Morphe-Patches)**
-
-- **[Beta](https://github.com/heval99/Heval-Morphe-Patches/releases)** — [Arm64-v8a](../../releases/download/all/camscanner-beta-heval99.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22a61cf8fccf3f%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22camscanner-beta-heval99%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Acamscanner%5C%5C%5C%5C-beta%5C%5C%5C%5C-heval99%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22camscanner-beta-heval99%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-
-> CamScanner is currently available in the Heval pre-release bundle, not its latest stable release. The beta build follows the latest published pre-release patch bundle and downloads the detected stock version directly from APKPure.
 
 [↑ Back to app index](#app-index)
 

@@ -29,25 +29,21 @@ For Gmail using bearinmindcat patches, select `bearinmindcat Gmail`. The build u
 
 For the additional Stable providers, select `HushMessenger`, `HushThreads`, `Piko IG Lite`, `Prathxm Chess.com` or `bufferk Medium`. All five are scheduled. Medium uses APKPure with an APKMirror fallback for the detected compatible version; the other four use the existing APKMirror compatible-version downloader. Existing HushFacebook build choices are unchanged.
 
-For Trakt using hyzor patches, select `hyzor Trakt` or `hyzor Trakt Beta`.
+For Trakt using hyzor patches, select `hyzor Trakt`.
 
-For Android Auto using Gearhead Patches, select `gearhead` or `gearhead Beta`. The patch author marks non-rooted use as untested; a re-signed Android Auto may not connect to a car.
+For Android Auto using Gearhead Patches, select `gearhead`. The patch author marks non-rooted use as untested; a re-signed Android Auto may not connect to a car.
 
-For Waze using Forsigh patches, select `forsigh`. This is an additional stable build alongside the existing rushiranpise Waze builds. The Forsigh beta currently targets Waze 5.29.0.0, which is not yet available from the configured APKMirror source, so it is not an automated build choice.
+For Waze using Forsigh patches, select `forsigh`. This is an additional stable build alongside the existing rushiranpise Waze builds.
 
-For CamScanner using Heval Morphe Patches, select `heval99 CamScanner Beta`. CamScanner is currently present in the Heval pre-release bundle only. This recipe downloads the compatible stock version directly from APKPure.
+For CamScanner using hoo-dles patches, select `hoo-dles`. The build uses the `camscanner-hoo-dles` patch selection and stable Hoo-dles patches.
 
 For Truecaller and Shazam using Heval Morphe Patches, select `heval99` in the `1. Manual Patch` workflow.
 
 For WhatsApp using MightyMich patches, select `MightyMich` in the `1. Manual Patch` workflow.
 
-For Adobe Acrobat, select `rushiranpise`. Flightradar24 is available through `rushiforai Flightradar24` (stable) and the existing `jagjordi` Stable/Beta choices.
+For Adobe Acrobat, select `rushiranpise`. Flightradar24 is available through `rushiforai Flightradar24` or the stable `jagjordi` choice.
 
-For the providers with a separate `Beta` option, choose it to build with the newest published patch release (stable or pre-release). The original option builds only with stable patches. Beta APK filenames and download links are separate, but the installed package name may be the same.
-
-Single-app providers may share a scheduled runner in small Stable or Beta batches. Only providers with a missing or outdated APK are selected, and their build files remain isolated. Manual choices still build just the selected provider and channel.
-
-The scheduled workflow also checks each enabled Beta APK filename. If any variant is missing or older than the selected patch release, the corresponding Beta workflow runs again. Providers that are disabled or use unsupported legacy patch formats are not automatically enabled.
+Single-app providers may share a scheduled runner in small batches. Only providers with a missing or outdated APK are selected, and their build files remain isolated. Manual choices still build just the selected provider.
 
 And then go to Readme click download your patched apps!
 
@@ -65,7 +61,7 @@ You should open the folder `Revanced-And-Revanced-Extended-Non-Root/src/patches/
 * For Trakt using hyzor: https://github.com/hyzor/hyzor-morphe-patches
 * For Android Auto using Gearhead Patches: https://github.com/ccloud-admin/gearhead-patches
 * For Waze using Forsigh: https://github.com/Forsigh/waze-patches
-* For CamScanner using Heval Morphe Patches: https://github.com/heval99/Heval-Morphe-Patches
+* For CamScanner using hoo-dles patches: https://github.com/hoo-dles/morphe-patches
 * For Revanced: https://github.com/revanced/revanced-patches
 * For Revanced Extended: https://github.com/inotia00/revanced-patches/tree/revanced-extended
 * For Revanced Extended forked by lavinhoque33: https://github.com/lavinhoque33/revanced-patches
@@ -75,7 +71,7 @@ For Google Photos using Loki Patches, use [gg-photos-loki](../src/patches/gg-pho
 
 For Trakt, Android Auto and Waze, use [trakt-hyzor](../src/patches/trakt-hyzor), [android-auto-gearhead](../src/patches/android-auto-gearhead) and [waze-forsigh](../src/patches/waze-forsigh), respectively.
 
-For CamScanner using Heval Morphe Patches, use [camscanner-heval99](../src/patches/camscanner-heval99). This target currently follows the upstream pre-release channel.
+For CamScanner using hoo-dles patches, use [camscanner-hoo-dles](../src/patches/camscanner-hoo-dles).
 
 For Truecaller and Shazam using Heval Morphe Patches, use [truecaller-heval99](../src/patches/truecaller-heval99). Truecaller follows Heval's upstream default patch selection; this repository does not force optional Truecaller patches. Features exposed by Heval as in-app Patch settings can be configured there, while build-time-only patches require a custom selection before rebuilding. See the [patch list](https://github.com/heval99/Heval-Morphe-Patches#-patches-list) for available patches.
 
