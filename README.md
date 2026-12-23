@@ -1273,7 +1273,7 @@ Original app: [Twitch:](https://play.google.com/store/apps/details?id=tv.twitch.
 </details>
 
 <details>
-  <summary><a name="twitter"></a><strong>Twitter</strong> · 3 providers</summary>
+  <summary><a name="twitter"></a><strong>Twitter</strong></summary>
 
 Original app: [Twitter:](https://play.google.com/store/apps/details?id=com.twitter.android)
 
@@ -1285,26 +1285,6 @@ Original app: [Twitter:](https://play.google.com/store/apps/details?id=com.twitt
 👉 [Official author download link](https://github.com/crimera/twitter-apk/releases)
 
 - **[Stable](https://github.com/crimera/piko/releases/latest)** — [Universal](../../releases/download/all/twitter-stable-piko.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22c939cd7f7aab%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22twitter-stable-piko%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Atwitter%5C%5C%5C%5C-stable%5C%5C%5C%5C-piko%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22twitter-stable-piko%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-- **[Beta](https://github.com/crimera/piko/releases/)** — [Universal](../../releases/download/all/twitter-beta-piko.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22d39a43e5c6cc%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22twitter-beta-piko%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Atwitter%5C%5C%5C%5C-beta%5C%5C%5C%5C-piko%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22twitter-beta-piko%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-
-</details>
-
-<details>
-  <summary><strong>Piko NewX</strong></summary>
-
-**[Piko NewX:](https://github.com/crimera/piko-newx)**
-
-- [Universal](../../releases/download/all/twitter-piko-newx.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22f6723e58736c%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22twitter-piko-newx%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Atwitter%5C%5C%5C%5C-piko%5C%5C%5C%5C-newx%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22twitter-piko-newx%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-
-</details>
-
-<details>
-  <summary><strong>Reseam</strong></summary>
-
-**[Reseam:](https://github.com/Reseam/patches)**
-
-- [Universal](../../releases/download/all/twitter-reseam.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%223c3f1c6b1ff1%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22twitter-reseam%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Atwitter%5C%5C%5C%5C-reseam%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22twitter-reseam%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
-- **[Beta](https://github.com/Reseam/patches/releases)** — [Universal](../../releases/download/all/twitter-beta-reseam.apk) [![Add to Obtainium](https://img.shields.io/badge/Add_to-Obtainium-2D7D46)](https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%226f2b689b3f21%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FFiorenMas%2FRevanced-And-Revanced-Extended-Non-Root%22%2C%22author%22%3A%22FiorenMas%22%2C%22name%22%3A%22twitter-beta-reseam%22%2C%22additionalSettings%22%3A%22%7B%5C%22apkFilterRegEx%5C%22%3A%5C%22%5E%28%3F%3Atwitter%5C%5C%5C%5C-beta%5C%5C%5C%5C-reseam%5C%5C%5C%5C.apk%29%24%5C%22%2C%5C%22autoApkFilterByArch%5C%22%3Atrue%2C%5C%22useLatestAssetDateAsReleaseDate%5C%22%3Atrue%2C%5C%22releaseDateAsVersion%5C%22%3Atrue%2C%5C%22versionDetection%5C%22%3Afalse%2C%5C%22appName%5C%22%3A%5C%22twitter-beta-reseam%5C%22%7D%22%2C%22overrideSource%22%3A%22GitHub%22%2C%22allowIdChange%22%3Atrue%7D)
 
 </details>
 
