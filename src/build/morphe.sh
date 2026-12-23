@@ -8,11 +8,13 @@ morphe_dl(){
 }
 1() {
 	morphe_dl
-	for arch in arm64-v8a armeabi-v7a; do
-		get_patches_key "youtube-morphe"
-		get_apk "com.google.android.youtube" "youtube-$arch" "apk" "$arch" || exit 1
-		patch "youtube-$arch" "morphe"
+	get_patches_key "youtube-morphe"
+	get_apk "com.google.android.youtube" "youtube" "apk" || exit 1
+	patch "youtube" "morphe"
+	for i in 0 1; do
+		split_arch "youtube" "morphe"
 	done
+	rm -f "./release/youtube-morphe.apk" || exit 1
 }
 2() {
 	morphe_dl
