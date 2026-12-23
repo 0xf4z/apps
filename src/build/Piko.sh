@@ -1,5 +1,5 @@
 #!/bin/bash
-# Twitter and Instagram using Piko patches. Keep the historical APK names.
+# Twitter using Piko patches.
 source src/build/utils.sh
 variant=stable
 dl_gh "morphe-desktop" "MorpheApp" "latest"

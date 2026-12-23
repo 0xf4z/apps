@@ -37,6 +37,8 @@ For Android Auto using Gearhead Patches, select `gearhead`. The patch author mar
 
 For Waze using Forsigh patches, select `forsigh`; it is the only Waze build provider.
 
+For Twitter, select `Twitter Piko Stable`; it is the only active Twitter build provider.
+
 For CamScanner using hoo-dles patches, select `hoo-dles`. The build uses the `camscanner-hoo-dles` patch selection and stable Hoo-dles patches.
 
 For Truecaller and Shazam using Heval Morphe Patches, select `heval99` in the `1. Manual Patch` workflow.

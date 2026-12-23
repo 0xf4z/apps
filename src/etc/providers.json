@@ -9,13 +9,6 @@
         "youtube-music-arm64-v8a-morphe.apk", "youtube-music-armeabi-v7a-morphe.apk"]}
   },
   {
-    "choice": "Reseam", "label": "Reseam Stable",
-    "script": "reseam.sh",
-    "targets": {"2": "Twitter"},
-    "check": {"repo": "Reseam/patches", "mode": "patch-stable",
-      "assets": ["twitter-reseam.apk"]}
-  },
-  {
     "choice": "DeRevanced", "label": "DeRevanced Stable",
     "script": "DeRevanced.sh",
     "targets": {"1": "Google Photos", "4": "SoundCloud", "5": "RAR", "7": "Proton Mail", "9": "Google Recorder"},
