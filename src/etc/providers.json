@@ -134,10 +134,10 @@
     "script": "mightymich.sh",
     "batch": "stable",
     "targets": {"": "WhatsApp", "lightroom": "Lightroom Mobile", "photoshop": "Adobe Photoshop",
-      "premiere-pro": "Adobe Premiere Pro", "photoshop-express": "Photoshop Express"},
+      "photoshop-express": "Photoshop Express"},
     "check": {"repo": "mich111discord/MightyMichs-Patches", "mode": "patch-stable",
       "assets": ["whatsapp-arm64-v8a-mightymich.apk", "lightroom-mightymich.apk",
-        "photoshop-mightymich.apk", "premiere-pro-mightymich.apk", "photoshop-express-mightymich.apk"]}
+        "photoshop-mightymich.apk", "photoshop-express-mightymich.apk"]}
   },
   {
     "choice": "docbt", "label": "docbt Stable",
@@ -175,10 +175,10 @@
     "choice": "rushiforai Flightradar24", "label": "rushiforai Stable",
     "script": "rushiforai.sh",
     "batch": "stable",
-    "targets": {"": "Flightradar24", "canva": "Canva", "excel": "Excel",
+    "targets": {"": "Flightradar24", "excel": "Excel",
       "kahoot": "Kahoot", "sticker-maker": "Sticker Maker", "word": "Word"},
     "check": {"repo": "rushiforai/morphe-patches", "mode": "patch-stable",
-      "assets": ["flightradar24-arm64-v8a-rushiforai.apk", "canva-rushiforai.apk",
+      "assets": ["flightradar24-arm64-v8a-rushiforai.apk",
         "excel-rushiforai.apk", "kahoot-rushiforai.apk", "sticker-maker-rushiforai.apk",
         "word-rushiforai.apk"]}
   },

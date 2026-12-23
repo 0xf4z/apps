@@ -13,9 +13,9 @@ case "$1" in
     symfonium) build_target "app.symfonik.music.player" "symfonium" ;;
     imo) build_target "com.imo.android.imoim" "imo" "apk" "apkpure" ;;
     duolingo) build_target "com.duolingo" "duolingo" ;;
-    localsend) build_target "org.localsend.localsend_app" "localsend" ;;
-    botim) build_target "im.thebot.messenger" "botim" ;;
-    zarchiver) build_target "ru.zdevs.zarchiver" "zarchiver" ;;
+    localsend) build_target "org.localsend.localsend_app" "localsend" "bundle" "apkpure" ;;
+    botim) build_target "im.thebot.messenger" "botim" "bundle" "apkpure" ;;
+    zarchiver) build_target "ru.zdevs.zarchiver" "zarchiver" "bundle" "apkpure" ;;
     proton-lumo) build_target "me.proton.android.lumo" "proton-lumo" ;;
     redreader) build_target "org.quantumbadger.redreader" "redreader" "apk" "apkpure" ;;
     *)

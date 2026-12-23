@@ -283,6 +283,15 @@
 		},
 		"org.cryptomator.freemium": {
 			"download_url": "https://apkpure.net/cryptomator-protect-privacy/org.cryptomator.freemium/download/"
+		},
+		"org.localsend.localsend_app": {
+			"download_url": "https://apkpure.net/localsend-transfer-files/org.localsend.localsend_app/download/"
+		},
+		"im.thebot.messenger": {
+			"download_url": "https://apkpure.net/botim-video-and-voice-call/im.thebot.messenger/download/"
+		},
+		"ru.zdevs.zarchiver": {
+			"download_url": "https://apkpure.net/zarchiver-2025/ru.zdevs.zarchiver/download/"
 		}
 	}
 }
