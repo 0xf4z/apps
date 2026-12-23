@@ -29,6 +29,8 @@ For Discord, select `Bettercord`; it is the only Discord build provider.
 
 For Gmail using bearinmindcat patches, select `bearinmindcat Gmail`. The build uses the source's default patch selections; the optional Add microG-RE support patch remains disabled by default and can be enabled in the selection's `include-patches` file.
 
+For Google Maps using bearinmindcat patches, select `bearinmindcat Google Maps`. The build selects the newest Maps version supported by the upstream patch bundle.
+
 For Hush-based builds, select `HushFacebook`, `HushGram`, `HushMessenger`, `HushPinterest`, `HushTelegram` or `HushThreads`. `HushGram` is the Hush Instagram source. `Prathxm Chess.com` and `bufferk Medium` remain available; Medium uses APKPure with an APKMirror fallback for the detected compatible version.
 
 For Trakt using hyzor patches, select `hyzor Trakt`.
@@ -46,6 +48,8 @@ For Truecaller and Shazam using Heval Morphe Patches, select `heval99` in the `1
 For WhatsApp using MightyMich patches, select `MightyMich` in the `1. Manual Patch` workflow.
 
 For Adobe Acrobat, select `rushiranpise`. Flightradar24 uses `rushiforai Flightradar24`, whose patch source includes the requested Doom patches.
+
+The manual dropdown also includes the requested community-source apps, including hxreborn's Symfonium, imo, Duolingo, LocalSend, Botim, ZArchiver, Proton Lumo and RedReader; amfakh's LinkedIn and Muslim Pro; and the added Adobe, office, media and utility apps. BookMyShow's patches are experimental. Each provider choice builds only its listed target app or apps.
 
 Single-app providers may share a scheduled runner in small batches. Only providers with a missing or outdated APK are selected, and their build files remain isolated. Manual choices still build just the selected provider.
 

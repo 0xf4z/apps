@@ -117,9 +117,9 @@
   {
     "choice": "arandomhooman", "label": "arandomhooman Stable",
     "script": "arandomhooman.sh",
-    "targets": {"1": "Twitch"},
+    "targets": {"1": "Twitch", "poweramp": "Poweramp"},
     "check": {"repo": "arandomhooman/hoomans-morphe-patches", "mode": "patch-stable",
-      "assets": ["twitch-arandomhooman.apk"]}
+      "assets": ["twitch-arandomhooman.apk", "poweramp-arandomhooman.apk"]}
   },
   {
     "choice": "Bettercord", "label": "Bettercord Stable",
@@ -133,9 +133,11 @@
     "choice": "MightyMich", "label": "MightyMich Stable",
     "script": "mightymich.sh",
     "batch": "stable",
-    "targets": {"": "WhatsApp"},
+    "targets": {"": "WhatsApp", "lightroom": "Lightroom Mobile", "photoshop": "Adobe Photoshop",
+      "premiere-pro": "Adobe Premiere Pro", "photoshop-express": "Photoshop Express"},
     "check": {"repo": "mich111discord/MightyMichs-Patches", "mode": "patch-stable",
-      "assets": ["whatsapp-arm64-v8a-mightymich.apk"]}
+      "assets": ["whatsapp-arm64-v8a-mightymich.apk", "lightroom-mightymich.apk",
+        "photoshop-mightymich.apk", "premiere-pro-mightymich.apk", "photoshop-express-mightymich.apk"]}
   },
   {
     "choice": "docbt", "label": "docbt Stable",
@@ -154,6 +156,14 @@
       "assets": ["gmail-bearinmindcat.apk"]}
   },
   {
+    "choice": "bearinmindcat Google Maps", "label": "bearinmindcat Google Maps Stable",
+    "script": "bearinmindcat.sh",
+    "batch": "stable",
+    "targets": {"maps": "Google Maps"},
+    "check": {"repo": "bearinmindcat/morphe-patches", "mode": "patch-stable",
+      "assets": ["google-maps-bearinmindcat.apk"]}
+  },
+  {
     "choice": "rushiranpise", "label": "rushiranpise Stable",
     "script": "rushiranpise.sh",
     "setup": "rushiranpise",
@@ -165,9 +175,12 @@
     "choice": "rushiforai Flightradar24", "label": "rushiforai Stable",
     "script": "rushiforai.sh",
     "batch": "stable",
-    "targets": {"": "Flightradar24"},
+    "targets": {"": "Flightradar24", "canva": "Canva", "excel": "Excel",
+      "kahoot": "Kahoot", "sticker-maker": "Sticker Maker", "word": "Word"},
     "check": {"repo": "rushiforai/morphe-patches", "mode": "patch-stable",
-      "assets": ["flightradar24-arm64-v8a-rushiforai.apk"]}
+      "assets": ["flightradar24-arm64-v8a-rushiforai.apk", "canva-rushiforai.apk",
+        "excel-rushiforai.apk", "kahoot-rushiforai.apk", "sticker-maker-rushiforai.apk",
+        "word-rushiforai.apk"]}
   },
   {
     "choice": "hyzor Trakt", "label": "hyzor Trakt Stable",
@@ -192,5 +205,121 @@
     "targets": {"": "Waze"},
     "check": {"repo": "Forsigh/waze-patches", "mode": "patch-stable",
       "assets": ["waze-arm64-v8a-forsigh.apk"]}
+  },
+  {
+    "choice": "hxreborn", "label": "hxreborn Stable",
+    "script": "hxreborn.sh",
+    "batch": "stable",
+    "targets": {"symfonium": "Symfonium", "imo": "imo", "duolingo": "Duolingo",
+      "localsend": "LocalSend", "botim": "Botim", "zarchiver": "ZArchiver",
+      "proton-lumo": "Proton Lumo", "redreader": "RedReader"},
+    "check": {"repo": "hxreborn/morphe-patches", "mode": "patch-stable",
+      "assets": ["symfonium-hxreborn.apk", "imo-hxreborn.apk", "duolingo-hxreborn.apk",
+        "localsend-hxreborn.apk", "botim-hxreborn.apk", "zarchiver-hxreborn.apk",
+        "proton-lumo-hxreborn.apk", "redreader-hxreborn.apk"]}
+  },
+  {
+    "choice": "amfakh", "label": "amfakh Stable",
+    "script": "fakh.sh",
+    "batch": "stable",
+    "targets": {"linkedin": "LinkedIn", "muslimpro": "Muslim Pro"},
+    "check": {"repo": "amfakh/fakh-patches", "mode": "patch-stable",
+      "assets": ["linkedin-fakh.apk", "muslimpro-fakh.apk"]}
+  },
+  {
+    "choice": "De-Vanced Letterboxd", "label": "Letterboxd (De-Vanced) Stable",
+    "script": "devanced.sh",
+    "batch": "stable",
+    "targets": {"": "Letterboxd"},
+    "check": {"repo": "RookieEnough/De-Vanced", "mode": "patch-stable",
+      "assets": ["letterboxd-devanced.apk"]}
+  },
+  {
+    "choice": "Vtsalparmar Blinkit", "label": "Blinkit (Vtsalparmar) Stable",
+    "script": "blinkit.sh",
+    "batch": "stable",
+    "targets": {"": "Blinkit"},
+    "check": {"repo": "Vtsalparmar/blinkit-morphe-patches", "mode": "patch-stable",
+      "assets": ["blinkit-vtsalparmar.apk"]}
+  },
+  {
+    "choice": "WaggBR Speedtest", "label": "Speedtest (WaggBR) Stable",
+    "script": "waggbr.sh",
+    "batch": "stable",
+    "targets": {"": "Speedtest"},
+    "check": {"repo": "WaggBR/Wagg13Patch_Morphe", "mode": "patch-stable",
+      "assets": ["speedtest-waggbr.apk"]}
+  },
+  {
+    "choice": "anxy Alight Motion", "label": "Alight Motion (anxy) Stable",
+    "script": "anxy.sh",
+    "batch": "stable",
+    "targets": {"": "Alight Motion"},
+    "check": {"repo": "anxyis/anxy-patches", "mode": "patch-stable",
+      "assets": ["alight-motion-anxy.apk"]}
+  },
+  {
+    "choice": "madushas Glassdoor", "label": "Glassdoor (madushas) Stable",
+    "script": "madushas.sh",
+    "batch": "stable",
+    "targets": {"": "Glassdoor"},
+    "check": {"repo": "madushas/morphe-patches-custom", "mode": "patch-stable",
+      "assets": ["glassdoor-madushas.apk"]}
+  },
+  {
+    "choice": "mwbra130 BookMyShow", "label": "BookMyShow (mwbra130; experimental patches)",
+    "script": "bookmyshow.sh",
+    "batch": "stable",
+    "targets": {"": "BookMyShow"},
+    "check": {"repo": "mwbra130/Retro-Bowl-College", "mode": "patch-stable",
+      "assets": ["bookmyshow-mwbra130.apk"]}
+  },
+  {
+    "choice": "byehi98 TrueCloud", "label": "TrueCloud (byehi98) Stable",
+    "script": "byehi98.sh",
+    "batch": "stable",
+    "targets": {"": "TrueCloud"},
+    "check": {"repo": "byehi98/okish-morphe-patches", "mode": "patch-stable",
+      "assets": ["truecloud-byehi98.apk"]}
+  },
+  {
+    "choice": "Saurabh825 BlaBlaCar", "label": "BlaBlaCar (Saurabh825) Stable",
+    "script": "saurabh825.sh",
+    "batch": "stable",
+    "targets": {"": "BlaBlaCar"},
+    "check": {"repo": "Saurabh825/morphe-patches", "mode": "patch-stable",
+      "assets": ["blablacar-saurabh825.apk"]}
+  },
+  {
+    "choice": "vippium Cryptomator", "label": "Cryptomator (vippium) Stable",
+    "script": "vippium.sh",
+    "batch": "stable",
+    "targets": {"": "Cryptomator"},
+    "check": {"repo": "vippium/brokenn-patches", "mode": "patch-stable",
+      "assets": ["cryptomator-vippium.apk"]}
+  },
+  {
+    "choice": "legendsciber Hungry Shark", "label": "Hungry Shark (legendsciber) Stable",
+    "script": "legendsciber.sh",
+    "batch": "stable",
+    "targets": {"": "Hungry Shark"},
+    "check": {"repo": "legendsciber/morphe-patches", "mode": "patch-stable",
+      "assets": ["hungry-shark-legendsciber.apk"]}
+  },
+  {
+    "choice": "kiraio-moe PixelLab", "label": "PixelLab (Lain) Stable",
+    "script": "lain.sh",
+    "batch": "stable",
+    "targets": {"": "PixelLab"},
+    "check": {"repo": "kiraio-moe/Lain-Patches", "mode": "patch-stable",
+      "assets": ["pixellab-lain.apk"]}
+  },
+  {
+    "choice": "Error404rt UNO", "label": "UNO (DOS) Stable",
+    "script": "dos.sh",
+    "batch": "stable",
+    "targets": {"": "UNO"},
+    "check": {"repo": "Error404rt/DOS", "mode": "patch-stable",
+      "assets": ["uno-dos.apk"]}
   }
 ]

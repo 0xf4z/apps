@@ -2,6 +2,32 @@
 # MightyMich build for WhatsApp; try advertised versions without relaxing patch failures.
 source ./src/build/utils.sh
 morphe_requirements "mich111discord/MightyMichs-Patches"
+case "$1" in
+    lightroom)
+        get_patches_key "mightymich"
+        get_apk "com.adobe.lrmobile" "lightroom" "bundle" || exit 1
+        patch "lightroom" "mightymich"
+        exit $?
+        ;;
+    photoshop)
+        get_patches_key "mightymich"
+        get_apk "com.adobe.photoshop.retail" "photoshop" "bundle" || exit 1
+        patch "photoshop" "mightymich"
+        exit $?
+        ;;
+    premiere-pro)
+        get_patches_key "mightymich"
+        get_apk "com.adobe.premiere" "premiere-pro" "bundle" || exit 1
+        patch "premiere-pro" "mightymich"
+        exit $?
+        ;;
+    photoshop-express)
+        get_patches_key "mightymich"
+        get_apk "com.adobe.psmobile" "photoshop-express" "bundle" || exit 1
+        patch "photoshop-express" "mightymich"
+        exit $?
+        ;;
+esac
 pkg=com.whatsapp
 app=whatsapp-arm64-v8a
 if ! versions=$(list_versions_morphe "$pkg") || [[ -z "$versions" ]]; then

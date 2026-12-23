@@ -82,6 +82,10 @@
 			"list_url": "https://www.apkmirror.com/uploads/?appcategory=gmail",
 			"example_url": "https://www.apkmirror.com/apk/google-inc/gmail/gmail-2026-11-02-1012472355-release-release/"
 		},
+		"com.google.android.apps.maps": {
+			"list_url": "https://www.apkmirror.com/uploads/?appcategory=maps",
+			"example_url": "https://www.apkmirror.com/apk/google-inc/maps/google-maps-26-44-06-1006895251-release/"
+		},
 		"com.google.android.youtube": {
 			"list_url": "https://www.apkmirror.com/uploads/?appcategory=youtube",
 			"example_url": "https://www.apkmirror.com/apk/google-inc/youtube/youtube-21-18-168-release/"
@@ -162,6 +166,94 @@
 		"tv.trakt.trakt": {
 			"list_url": "https://www.apkmirror.com/apk/trakt/trakt/",
 			"example_url": "https://www.apkmirror.com/apk/trakt/trakt/trakt-tv-shows-movies-3-31-0-release/"
+		},
+		"com.matteljv.uno": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=UNO+Mattel"
+		},
+		"app.symfonik.music.player": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Symfonium",
+			"example_url": "https://www.apkmirror.com/apk/tolriq/symfonium-music-player-cast/symfonium-music-player-cast-16-0-0-release/"
+		},
+		"com.linkedin.android": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=LinkedIn"
+		},
+		"com.letterboxd.letterboxd": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Letterboxd"
+		},
+		"com.imo.android.imoim": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=imo+video+calls"
+		},
+		"com.grofers.customerapp": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Blinkit"
+		},
+		"org.zwanoo.android.speedtest": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Speedtest"
+		},
+		"com.alightcreative.motion": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Alight+Motion"
+		},
+		"org.localsend.localsend_app": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=LocalSend"
+		},
+		"im.thebot.messenger": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=BOTIM"
+		},
+		"ru.zdevs.zarchiver": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=ZArchiver"
+		},
+		"com.glassdoor.app": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Glassdoor"
+		},
+		"com.adobe.lrmobile": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Adobe+Lightroom"
+		},
+		"com.bt.bms": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=BookMyShow"
+		},
+		"me.proton.android.lumo": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Proton+Lumo"
+		},
+		"com.maxmpz.audioplayer": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Poweramp"
+		},
+		"org.quantumbadger.redreader": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=RedReader"
+		},
+		"com.adobe.photoshop.retail": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Adobe+Photoshop"
+		},
+		"com.adobe.premiere": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Adobe+Premiere+Rush"
+		},
+		"com.comuto": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=BlaBlaCar"
+		},
+		"com.canva.editor": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Canva"
+		},
+		"org.cryptomator.freemium": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Cryptomator"
+		},
+		"com.microsoft.office.excel": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Microsoft+Excel"
+		},
+		"com.fgol.HungrySharkEvolution": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Hungry+Shark+Evolution"
+		},
+		"no.mobitroll.kahoot.android": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Kahoot"
+		},
+		"com.adobe.psmobile": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Photoshop+Express"
+		},
+		"com.imaginstudio.imagetools.pixellab": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=PixelLab"
+		},
+		"com.marsvard.stickermakerforwhatsapp": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Sticker+Maker"
+		},
+		"com.microsoft.office.word": {
+			"list_url": "https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=Microsoft+Word"
 		}
 	},
 	"apkpure": {
@@ -173,6 +265,12 @@
 		},
 		"com.strava": {
 			"download_url": "https://apkpure.com/strava-run-hike-android-exercise-laugh/com.strava/downloading/"
+		},
+		"com.bitsmedia.android.muslimpro": {
+			"download_url": "https://apkpure.net/muslim-pro-ramadan-2023/com.bitsmedia.android.muslimpro/download/"
+		},
+		"com.generalcomp.truecloud": {
+			"download_url": "https://apkpure.net/true-cloud/com.generalcomp.truecloud/download/"
 		}
 	}
 }
