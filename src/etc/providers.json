@@ -20,20 +20,19 @@
   {
     "choice": "Reseam", "label": "Reseam Stable",
     "script": "reseam.sh",
-    "targets": {"1": "YouTube + YouTube Music", "2": "Reddit + Twitter", "3": "TikTok + Instagram", "4": "Twitch + Discord", "5": "Pinterest + Threads", "6": "Telegram", "7": "Messenger", "8": "Facebook"},
+    "targets": {"1": "YouTube + YouTube Music", "2": "Reddit + Twitter", "3": "Instagram", "4": "Twitch + Discord", "5": "Pinterest + Threads", "6": "Telegram", "7": "Messenger", "8": "Facebook"},
     "check": {"repo": "Reseam/patches", "mode": "patch-stable",
       "assets": ["youtube-reseam.apk", "messenger-arm64-v8a-reseam.apk", "facebook-arm64-v8a-reseam.apk"]}
   },
   {
     "choice": "Reseam Beta", "label": "Reseam Beta",
     "script": "reseam-beta.sh",
-    "targets": {"1": "YouTube + YouTube Music", "2": "Reddit + Twitter", "3": "TikTok + Instagram", "4": "Twitch + Discord", "5": "Pinterest + Threads", "6": "Telegram", "7": "Messenger", "8": "Facebook"},
+    "targets": {"1": "YouTube + YouTube Music", "2": "Reddit + Twitter", "3": "Instagram", "4": "Twitch + Discord", "5": "Pinterest + Threads", "6": "Telegram", "7": "Messenger", "8": "Facebook"},
     "check": {"repo": "Reseam/patches", "mode": "patch-beta",
       "assets": ["youtube-beta-reseam.apk", "youtube-music-arm64-v8a-beta-reseam.apk", "reddit-beta-reseam.apk",
-                 "reddit-arm64-v8a-beta-reseam.apk", "twitter-beta-reseam.apk", "tiktok-beta-reseam.apk",
-                 "instagram-arm64-v8a-beta-reseam.apk", "twitch-beta-reseam.apk",
-                 "twitch-arm64-v8a-beta-reseam.apk", "discord-beta-reseam.apk", "pinterest-beta-reseam.apk",
-                 "threads-arm64-v8a-beta-reseam.apk", "telegram-beta-reseam.apk",
+                 "reddit-arm64-v8a-beta-reseam.apk", "twitter-beta-reseam.apk", "instagram-arm64-v8a-beta-reseam.apk",
+                 "twitch-beta-reseam.apk", "twitch-arm64-v8a-beta-reseam.apk", "discord-beta-reseam.apk",
+                 "pinterest-beta-reseam.apk", "threads-arm64-v8a-beta-reseam.apk", "telegram-beta-reseam.apk",
                  "messenger-arm64-v8a-beta-reseam.apk", "facebook-arm64-v8a-beta-reseam.apk",
                  "youtube-arm64-v8a-beta-reseam.apk", "youtube-armeabi-v7a-beta-reseam.apk",
                  "youtube-x86_64-beta-reseam.apk", "youtube-x86-beta-reseam.apk"]}
@@ -41,24 +40,21 @@
   {
     "choice": "DeRevanced", "label": "DeRevanced Stable",
     "script": "DeRevanced.sh",
-    "targets": {"1": "Google Photos", "2": "Messenger + Facebook", "3": "Pixiv + Twitch", "4": "Tumblr + SoundCloud", "5": "RAR", "6": "Photomath", "7": "Proton Mail + Threads", "8": "Viber", "9": "Google Recorder", "10": "TikTok + TikTok Asia"},
+    "targets": {"1": "Google Photos", "2": "Messenger + Facebook", "3": "Twitch", "4": "SoundCloud", "5": "RAR", "7": "Proton Mail + Threads", "9": "Google Recorder"},
     "check": {"repo": "RookieEnough/De-ReVanced", "mode": "patch-stable",
       "assets": ["gg-photos-arm64-v8a-derevanced.apk"]}
   },
   {
     "choice": "DeRevanced Beta", "label": "DeRevanced Beta",
     "script": "DeRevanced-beta.sh",
-    "targets": {"1": "Google Photos", "2": "Messenger + Facebook", "3": "Pixiv + Twitch", "4": "Tumblr + SoundCloud", "5": "RAR", "6": "Photomath", "7": "Proton Mail + Threads", "8": "Viber", "9": "Google Recorder", "10": "TikTok + TikTok Asia"},
+    "targets": {"1": "Google Photos", "2": "Messenger + Facebook", "3": "Twitch", "4": "SoundCloud", "5": "RAR", "7": "Proton Mail + Threads", "9": "Google Recorder"},
     "check": {"repo": "RookieEnough/De-ReVanced", "mode": "patch-beta",
       "assets": ["gg-photos-arm64-v8a-beta-derevanced.apk", "messenger-arm64-v8a-beta-derevanced.apk",
-                 "facebook-arm64-v8a-beta-derevanced.apk", "pixiv-beta-derevanced.apk",
-                 "twitch-beta-derevanced.apk", "twitch-arm64-v8a-beta-derevanced.apk", "tumblr-beta-derevanced.apk",
-                 "tumblr-arm64-v8a-beta-derevanced.apk", "soundcloud-beta-derevanced.apk",
+                 "facebook-arm64-v8a-beta-derevanced.apk", "twitch-beta-derevanced.apk",
+                 "twitch-arm64-v8a-beta-derevanced.apk", "soundcloud-beta-derevanced.apk",
                  "soundcloud-arm64-v8a-beta-derevanced.apk", "rar-beta-derevanced.apk",
-                 "photomath-beta-derevanced.apk", "protonmail-beta-derevanced.apk",
-                 "threads-arm64-v8a-beta-derevanced.apk", "viber-beta-derevanced.apk",
-                 "google-recorder-beta-derevanced.apk", "tiktok-beta-derevanced.apk",
-                 "tiktok-asia-beta-derevanced.apk"]}
+                 "protonmail-beta-derevanced.apk", "threads-arm64-v8a-beta-derevanced.apk",
+                 "google-recorder-beta-derevanced.apk"]}
   },
   {
     "choice": "Loki", "label": "Loki Stable",
@@ -143,14 +139,6 @@
       "assets": ["messenger-arm64-v8a-hushmessenger.apk"]}
   },
   {
-    "choice": "HushTumblr", "label": "HushTumblr Stable",
-    "script": "hushtumblr.sh",
-    "batch": "stable",
-    "targets": {"": "Tumblr"},
-    "check": {"repo": "SysAdminDoc/HushTumblr", "mode": "patch-stable",
-      "assets": ["tumblr-hushtumblr.apk"]}
-  },
-  {
     "choice": "HushThreads", "label": "HushThreads Stable",
     "script": "hushthreads.sh",
     "batch": "stable",
@@ -185,12 +173,12 @@
   {
     "choice": "hoo-dles", "label": "hoo-dles Stable",
     "script": "hoo-dles.sh",
-    "targets": {"1": "Prime Video + AdGuard", "2": "Duolingo + Proton VPN", "3": "Smart Launcher + SoundCloud", "4": "Solid Explorer + WPS Office", "5": "CamScanner"}
+    "targets": {"1": "Prime Video + AdGuard", "2": "Duolingo + Proton VPN", "3": "SoundCloud", "4": "WPS Office", "5": "CamScanner"}
   },
   {
     "choice": "hoo-dles Beta", "label": "hoo-dles Beta",
     "script": "hoo-dles-beta.sh",
-    "targets": {"1": "Prime Video + AdGuard", "2": "Duolingo + Proton VPN", "3": "Smart Launcher + SoundCloud", "4": "Solid Explorer + WPS Office", "5": "CamScanner"}
+    "targets": {"1": "Prime Video + AdGuard", "2": "Duolingo + Proton VPN", "3": "SoundCloud", "4": "WPS Office", "5": "CamScanner"}
   },
   {
     "choice": "bufferk", "label": "bufferk Stable",
@@ -209,69 +197,30 @@
   {
     "choice": "heval99", "label": "Heval99 Stable",
     "script": "heval99.sh",
-    "targets": {"truecaller": "Truecaller", "shazam": "Shazam", "fx-file-explorer": "FX File Explorer"},
+    "targets": {"truecaller": "Truecaller", "shazam": "Shazam"},
     "check": {"repo": "heval99/Heval-Morphe-Patches", "mode": "patch-stable",
-      "assets": ["truecaller-arm64-v8a-heval99.apk", "shazam-arm64-v8a-heval99.apk", "fx-file-explorer-heval99.apk"]}
+      "assets": ["truecaller-arm64-v8a-heval99.apk", "shazam-arm64-v8a-heval99.apk"]}
   },
   {
     "choice": "heval99 Beta", "label": "Heval99 Beta",
     "script": "heval99-beta.sh",
-    "targets": {"truecaller": "Truecaller", "shazam": "Shazam", "fx-file-explorer": "FX File Explorer"},
+    "targets": {"truecaller": "Truecaller", "shazam": "Shazam"},
     "check": {"repo": "heval99/Heval-Morphe-Patches", "mode": "patch-beta",
-      "assets": ["truecaller-arm64-v8a-beta-heval99.apk", "shazam-arm64-v8a-beta-heval99.apk",
-                 "fx-file-explorer-beta-heval99.apk"]}
+      "assets": ["truecaller-arm64-v8a-beta-heval99.apk", "shazam-arm64-v8a-beta-heval99.apk"]}
   },
   {
     "choice": "arandomhooman", "label": "arandomhooman Stable",
     "script": "arandomhooman.sh",
-    "targets": {"1": "Twitch + Tumblr", "2": "Battery Guru"},
+    "targets": {"1": "Twitch"},
     "check": {"repo": "arandomhooman/hoomans-morphe-patches", "mode": "patch-stable",
       "assets": ["twitch-arandomhooman.apk"]}
   },
   {
     "choice": "arandomhooman Beta", "label": "arandomhooman Beta",
     "script": "arandomhooman-beta.sh",
-    "targets": {"1": "Twitch + Tumblr", "2": "Battery Guru"},
+    "targets": {"1": "Twitch"},
     "check": {"repo": "arandomhooman/hoomans-morphe-patches", "mode": "patch-beta",
-      "assets": ["twitch-beta-arandomhooman.apk", "tumblr-beta-arandomhooman.apk",
-                 "battery-guru-beta-arandomhooman.apk"]}
-  },
-  {
-    "choice": "icysymmetra", "label": "icysymmetra Stable",
-    "script": "icysymmetra.sh",
-    "batch": "stable",
-    "targets": {"": "TikTok"},
-    "check": {"repo": "icysymmetra/tiktok-patches-for-morphe", "mode": "patch-stable",
-      "assets": ["tiktok-icysymmetra.apk"]}
-  },
-  {
-    "choice": "icysymmetra Beta", "label": "icysymmetra Beta",
-    "script": "icysymmetra-beta.sh",
-    "batch": "beta",
-    "targets": {"": "TikTok"},
-    "check": {"repo": "icysymmetra/tiktok-patches-for-morphe", "mode": "patch-beta",
-      "assets": ["tiktok-beta-icysymmetra.apk"]}
-  },
-  {
-    "choice": "hxreborn", "label": "hxreborn Stable",
-    "script": "hxreborn.sh",
-    "targets": {"aliexpress": "AliExpress", "network-analyzer": "Network Analyzer", "showly": "Showly", "tradingview": "TradingView"},
-    "check": {"repo": "hxreborn/morphe-patches", "mode": "patch-stable",
-      "assets": ["aliexpress-hxreborn.apk", "network-analyzer-hxreborn.apk", "showly-hxreborn.apk", "tradingview-hxreborn.apk"]}
-  },
-  {
-    "choice": "hxreborn Beta", "label": "hxreborn Beta",
-    "script": "hxreborn-beta.sh",
-    "targets": {"aliexpress": "AliExpress", "network-analyzer": "Network Analyzer", "showly": "Showly", "tradingview": "TradingView"},
-    "check": {"repo": "hxreborn/morphe-patches", "mode": "patch-beta",
-      "assets": ["aliexpress-beta-hxreborn.apk", "network-analyzer-beta-hxreborn.apk", "showly-beta-hxreborn.apk", "tradingview-beta-hxreborn.apk"]}
-  },
-  {
-    "choice": "kveld9 Moovit", "label": "kveld9 Stable",
-    "script": "kveld9.sh",
-    "targets": {"": "Moovit"},
-    "check": {"repo": "https://codeberg.org/kveld9/kveld-extra-morphe-patches", "mode": "patch-stable",
-      "assets": ["moovit-kveld9.apk"]}
+      "assets": ["twitch-beta-arandomhooman.apk"]}
   },
   {
     "choice": "browzomje", "label": "browzomje Stable",
@@ -365,7 +314,7 @@
     "choice": "rushiranpise", "label": "rushiranpise Stable",
     "script": "rushiranpise.sh",
     "setup": "rushiranpise",
-    "targets": {"1": "Waze + AdGuard", "2": "Psiphon + Proton VPN", "3": "Windscribe", "4": "Amazon Shopping", "5": "Adobe Acrobat"},
+    "targets": {"1": "Waze + AdGuard", "2": "Proton VPN", "3": "Windscribe", "5": "Adobe Acrobat"},
     "check": {"repo": "rushiranpise/morphe-patches", "mode": "patch-stable",
       "assets": ["adguard-rushiranpise.apk", "adobe-acrobat-rushiranpise.apk"]}
   },
@@ -373,32 +322,11 @@
     "choice": "rushiranpise Beta", "label": "rushiranpise Beta",
     "script": "rushiranpise-beta.sh",
     "setup": "rushiranpise",
-    "targets": {"1": "Waze + AdGuard", "2": "Psiphon + Proton VPN", "3": "Windscribe", "4": "Amazon Shopping", "5": "Adobe Acrobat"},
+    "targets": {"1": "Waze + AdGuard", "2": "Proton VPN", "3": "Windscribe", "5": "Adobe Acrobat"},
     "check": {"repo": "rushiranpise/morphe-patches", "mode": "patch-beta",
-      "assets": ["adguard-beta-rushiranpise.apk", "waze-beta-rushiranpise.apk", "psiphon-beta-rushiranpise.apk",
+      "assets": ["adguard-beta-rushiranpise.apk", "waze-beta-rushiranpise.apk",
                  "protonvpn-beta-rushiranpise.apk", "windscribe-beta-rushiranpise.apk",
-                 "amazon-shopping-beta-rushiranpise.apk", "adobe-acrobat-beta-rushiranpise.apk"]}
-  },
-  {
-    "choice": "Dropped Patches - indrastorms", "label": "Dropped Patches (indrastorms)",
-    "script": "Dropped-Patches-Revanced.sh",
-    "targets": {"": "Tasker + Nova Launcher + FX File Explorer"}
-  },
-  {
-    "choice": "BadFella", "label": "BadFella Stable",
-    "script": "badfella.sh",
-    "batch": "stable",
-    "targets": {"": "TickTick"},
-    "check": {"repo": "XBadFellaX/BadFella-Patches", "mode": "patch-stable",
-      "assets": ["ticktick-arm64-v8a-badfella.apk"]}
-  },
-  {
-    "choice": "BadFella Beta", "label": "BadFella Beta",
-    "script": "badfella-beta.sh",
-    "batch": "beta",
-    "targets": {"": "TickTick"},
-    "check": {"repo": "XBadFellaX/BadFella-Patches", "mode": "patch-beta",
-      "assets": ["ticktick-arm64-v8a-beta-badfella.apk"]}
+                 "adobe-acrobat-beta-rushiranpise.apk"]}
   },
   {
     "choice": "rushiforai Flightradar24", "label": "rushiforai Stable",
@@ -423,52 +351,6 @@
     "targets": {"": "Flightradar24"},
     "check": {"repo": "jagjordi/morphe-patches", "mode": "patch-beta",
       "assets": ["flightradar24-arm64-v8a-beta-jagjordi.apk"]}
-  },
-  {
-    "choice": "amfakh", "label": "amfakh Stable",
-    "script": "amfakh.sh",
-    "batch": "stable",
-    "targets": {"": "Smart Life"},
-    "check": {"repo": "amfakh/fakh-patches", "mode": "patch-stable",
-      "assets": ["smart-life-amfakh.apk"]}
-  },
-  {
-    "choice": "amfakh Beta", "label": "amfakh Beta",
-    "script": "amfakh-beta.sh",
-    "batch": "beta",
-    "targets": {"": "Smart Life"},
-    "check": {"repo": "amfakh/fakh-patches", "mode": "patch-beta",
-      "assets": ["smart-life-beta-amfakh.apk"]}
-  },
-  {
-    "choice": "rimixyz", "label": "rimixyz Stable",
-    "script": "rimixyz.sh",
-    "targets": {"": "17TRACK"},
-    "check": {"repo": "rimixyz/morphe-patches", "mode": "patch-stable",
-      "assets": ["17track-rimixyz.apk"]}
-  },
-  {
-    "choice": "rimixyz Beta", "label": "rimixyz Beta",
-    "script": "rimixyz-beta.sh",
-    "targets": {"": "17TRACK"},
-    "check": {"repo": "rimixyz/morphe-patches", "mode": "patch-beta",
-      "assets": ["17track-beta-rimixyz.apk"]}
-  },
-  {
-    "choice": "hyzor", "label": "hyzor Stable",
-    "script": "hyzor.sh",
-    "batch": "stable",
-    "targets": {"": "Nova Launcher"},
-    "check": {"repo": "hyzor/hyzor-morphe-patches", "mode": "patch-stable",
-      "assets": ["nova-launcher-hyzor.apk"]}
-  },
-  {
-    "choice": "hyzor Beta", "label": "hyzor Beta",
-    "script": "hyzor-beta.sh",
-    "batch": "beta",
-    "targets": {"": "Nova Launcher"},
-    "check": {"repo": "hyzor/hyzor-morphe-patches", "mode": "patch-beta",
-      "assets": ["nova-launcher-beta-hyzor.apk"]}
   },
   {
     "choice": "hyzor Trakt", "label": "hyzor Trakt Stable",

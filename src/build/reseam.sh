@@ -40,10 +40,6 @@ Reseam_dl(){
 }
 3() {
 	Reseam_dl
-	# Patch TikTok:
-	get_patches_key "tiktok-reseam"
-	get_apk "com.zhiliaoapp.musically" "tiktok" "apk" "arm64-v8a + armeabi-v7a" "nodpi" || exit 1
-	patch "tiktok" "reseam"
 	# Patch Instagram:
 	# Arm64-v8a
 	get_patches_key "instagram-reseam"

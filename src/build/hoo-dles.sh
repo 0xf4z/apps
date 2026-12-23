@@ -37,13 +37,6 @@ hoo-dles_dl(){
 }
 3() {
 	hoo-dles_dl
-	# Patch Smart Launcher
-	get_patches_key "smart-launcher-hoo-dles"
-	detect_version "ginlemon.flowerfree" || exit 1
-	[[ -n "$version" ]] || { red_log "[-] No compatible Smart Launcher version in patch bundle"; exit 1; }
-	get_apk "ginlemon.flowerfree" "smart-launcher" "apk" || exit 1
-	verify_stock_apk ./download/smart-launcher.apk ginlemon.flowerfree "$version" || exit 1
-	patch "smart-launcher" "hoo-dles"
 	# Patch SoundCloud
 	get_patches_key "soundcloud-hoo-dles"
 	get_apk "com.soundcloud.android" "soundcloud" "bundle" "universal" "nodpi" "Android 12L+" || exit 1
@@ -51,10 +44,6 @@ hoo-dles_dl(){
 }
 4() {
 	hoo-dles_dl
-	# Patch Solid Explorer
-	get_patches_key "solid-explorer-hoo-dles"
-	get_apk "pl.solidexplorer2" "solid-explorer" "bundle" || exit 1
-	patch "solid-explorer" "hoo-dles"
 	# WPS Office
 	get_patches_key "WPS-Office-hoo-dles"
 	get_apk "cn.wps.moffice_eng" "wps-office" "apk" || exit 1
